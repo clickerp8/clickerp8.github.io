@@ -1,4 +1,8 @@
 title: clickERP
-description: Free SAP BTP CAP guides, interview prep and live demo classes.
+description: Live online SAP courses from ₹12,999 (S/4HANA, ABAP, SAP BTP, SAP Business AI), free SAP CAP guides, interview prep and SAP consulting.
+# No `url:` here on purpose. GitHub Pages fills it in from the Pages domain,
+# so links and the sitemap follow the custom domain once it is set.
+plugins:
+  - jekyll-sitemap
 exclude:
   - preview-mobile.png
