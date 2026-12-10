@@ -1,3 +1,6 @@
+---
+description: "Connect a SAP CAP app to SAP S/4HANA: read customers from S/4HANA and add your own notes, with test data first and then the SAP sandbox."
+---
 # Connect Your CAP App to SAP S/4HANA: Customer Notes
 
 Most real SAP apps don't live alone. They use data that already sits in SAP S/4HANA, like customers, products or orders.

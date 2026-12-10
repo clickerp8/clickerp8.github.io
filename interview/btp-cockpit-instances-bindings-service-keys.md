@@ -1,3 +1,6 @@
+---
+description: "SAP BTP interview prep: what you see in the BTP cockpit after deploying a CAP app, including service instances, bindings and service keys."
+---
 # What you see in the BTP cockpit after deploying a CAP app
 
 Covers: the apps and instances ending in `-srv`, `-db`, `-db-deployer`, `-auth`, `-destination`, `-html5-repo-…`, plus **binding** and **service key**.

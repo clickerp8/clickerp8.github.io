@@ -1,3 +1,6 @@
+---
+description: "Build your first SAP CAP app from an empty folder: customers, orders, an OData API, sample data and a Fiori screen, with no JavaScript."
+---
 # Build Your First SAP CAP App from Zero
 
 Most people think building an SAP app needs months of coding. It doesn't.

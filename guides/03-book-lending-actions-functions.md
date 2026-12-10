@@ -1,3 +1,6 @@
+---
+description: "Learn actions and functions in SAP CAP by building a book lending app with borrow and return operations and Fiori buttons."
+---
 # Actions and Functions in SAP CAP: Build a Book Lending App
 
 CAP gives every entity create, read, update and delete for free. But real businesses don't think that way. They think in verbs: a member **borrows** a book, a member **returns** it.

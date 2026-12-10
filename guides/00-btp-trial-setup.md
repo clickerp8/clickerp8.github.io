@@ -1,3 +1,6 @@
+---
+description: "Set up your free SAP BTP trial account and SAP Business Application Studio, step by step. No credit card and no installs needed."
+---
 # Set Up Your Free SAP BTP Trial
 
 Before you build anything in SAP CAP, you need two free tools. This guide sets up both, step by step.

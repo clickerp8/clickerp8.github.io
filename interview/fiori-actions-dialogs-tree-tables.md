@@ -1,3 +1,6 @@
+---
+description: "SAP Fiori Elements interview answers: actions, dialogs, custom buttons and tree tables in SAP CAP, with short spoken answers."
+---
 # Interview answers: Fiori Elements actions, dialogs and tree tables
 
 Each question has a **short spoken answer** (what to say in 30–60 seconds) and **deeper detail** (if the interviewer digs in).
